@@ -1,0 +1,438 @@
+{
+  "address": "0x0e6a22f55Ed6f95Fe0b7d018C314C20124b49376",
+  "abi": [
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "ContractCreated",
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "contractId",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "borrower",
+          "indexed": true
+        },
+        {
+          "type": "uint256",
+          "name": "goldWeight",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "loanAmount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "tenor",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "ContractExtended",
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "contractId",
+          "indexed": true
+        },
+        {
+          "type": "uint256",
+          "name": "newTenor",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "timestamp",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "ContractRedeemed",
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "contractId",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "borrower",
+          "indexed": true
+        },
+        {
+          "type": "uint256",
+          "name": "timestamp",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "anonymous": false,
+      "name": "PaymentMade",
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "contractId",
+          "indexed": true
+        },
+        {
+          "type": "address",
+          "name": "payer",
+          "indexed": true
+        },
+        {
+          "type": "uint256",
+          "name": "amount",
+          "indexed": false
+        },
+        {
+          "type": "uint256",
+          "name": "timestamp",
+          "indexed": false
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "contractCounter",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "contracts",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": "id"
+        },
+        {
+          "type": "address",
+          "name": "borrower"
+        },
+        {
+          "type": "uint256",
+          "name": "goldWeight"
+        },
+        {
+          "type": "uint256",
+          "name": "goldPurity"
+        },
+        {
+          "type": "uint256",
+          "name": "loanAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "ujrahAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "tenor"
+        },
+        {
+          "type": "uint256",
+          "name": "startTime"
+        },
+        {
+          "type": "uint256",
+          "name": "lastPaymentTime"
+        },
+        {
+          "type": "bool",
+          "name": "isActive"
+        },
+        {
+          "type": "bool",
+          "name": "isPaid"
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "createContract",
+      "constant": false,
+      "payable": false,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_goldWeight"
+        },
+        {
+          "type": "uint256",
+          "name": "_goldPurity"
+        },
+        {
+          "type": "uint256",
+          "name": "_loanAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "_ujrahAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "_tenor"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "createContractForBorrower",
+      "constant": false,
+      "payable": false,
+      "inputs": [
+        {
+          "type": "address",
+          "name": "_borrower"
+        },
+        {
+          "type": "uint256",
+          "name": "_goldWeight"
+        },
+        {
+          "type": "uint256",
+          "name": "_goldPurity"
+        },
+        {
+          "type": "uint256",
+          "name": "_loanAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "_ujrahAmount"
+        },
+        {
+          "type": "uint256",
+          "name": "_tenor"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "extendContract",
+      "constant": false,
+      "stateMutability": "payable",
+      "payable": true,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_contractId"
+        },
+        {
+          "type": "uint256",
+          "name": "_additionalMonths"
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "getContract",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_contractId"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "tuple",
+          "name": "",
+          "components": [
+            {
+              "type": "uint256",
+              "name": "id"
+            },
+            {
+              "type": "address",
+              "name": "borrower"
+            },
+            {
+              "type": "uint256",
+              "name": "goldWeight"
+            },
+            {
+              "type": "uint256",
+              "name": "goldPurity"
+            },
+            {
+              "type": "uint256",
+              "name": "loanAmount"
+            },
+            {
+              "type": "uint256",
+              "name": "ujrahAmount"
+            },
+            {
+              "type": "uint256",
+              "name": "tenor"
+            },
+            {
+              "type": "uint256",
+              "name": "startTime"
+            },
+            {
+              "type": "uint256",
+              "name": "lastPaymentTime"
+            },
+            {
+              "type": "bool",
+              "name": "isActive"
+            },
+            {
+              "type": "bool",
+              "name": "isPaid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getContractCount",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "getUserContracts",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "address",
+          "name": "_user"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "uint256[]",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "isOverdue",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_contractId"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "bool",
+          "name": ""
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "makePayment",
+      "constant": false,
+      "stateMutability": "payable",
+      "payable": true,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_contractId"
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "redeemGold",
+      "constant": false,
+      "payable": false,
+      "inputs": [
+        {
+          "type": "uint256",
+          "name": "_contractId"
+        }
+      ],
+      "outputs": []
+    },
+    {
+      "type": "function",
+      "name": "userContracts",
+      "constant": true,
+      "stateMutability": "view",
+      "payable": false,
+      "inputs": [
+        {
+          "type": "address",
+          "name": ""
+        },
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ],
+      "outputs": [
+        {
+          "type": "uint256",
+          "name": ""
+        }
+      ]
+    }
+  ]
+}

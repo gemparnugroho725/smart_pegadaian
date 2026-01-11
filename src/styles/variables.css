@@ -1,0 +1,126 @@
+:root {
+  /* ========================================
+     PEGADAIAN BRAND COLOR SYSTEM
+     ======================================== */
+  
+  /* Primary Colors - Main Brand Identity */
+  --color-primary: #009A44;           /* Pegadaian Green - Main CTA, Navigation, Key indicators */
+  --color-primary-dark: #007A35;      /* Darker shade for hover states */
+  --color-primary-light: #00C055;     /* Lighter shade for subtle highlights */
+  --color-primary-rgb: 0, 154, 68;    /* RGB values for opacity usage */
+  
+  /* Secondary Colors - Supporting Elements */
+  --color-secondary: #6ABB45;         /* Light Green - Supporting buttons, submenu, info tags */
+  --color-secondary-dark: #58A038;    /* Darker secondary */
+  --color-secondary-light: #8FD46D;   /* Lighter secondary */
+  --color-secondary-rgb: 106, 187, 69;
+  
+  /* Accent Colors - Gold for Value-related Items Only */
+  --color-gold: #D4AF37;              /* Gold - ONLY for gold items, value data, premium highlights */
+  --color-gold-dark: #B89530;         /* Darker gold */
+  --color-gold-light: #E0C563;        /* Lighter gold */
+  --color-gold-rgb: 212, 175, 55;
+  
+  /* Background Colors */
+  --color-bg-main: #FFFFFF;           /* Main background - White */
+  --color-bg-secondary: #F7F7F7;      /* Secondary background - Light gray */
+  --color-bg-card: #FFFFFF;           /* Card background */
+  --color-bg-card-hover: #F7F7F7;     /* Card hover state */
+  --color-bg-accent: #F0F9F4;         /* Light green tint for accents */
+  
+  /* Text Colors - Hierarchy */
+  --color-text-primary: #2B2B2B;      /* Primary text - Dark gray */
+  --color-text-secondary: #6B6B6B;    /* Secondary text */
+  --color-text-muted: #9B9B9B;        /* Muted text */
+  --color-text-disabled: #C0C0C0;     /* Disabled text */
+  --color-text-inverse: #FFFFFF;      /* Text on dark backgrounds */
+  
+  /* Border & Divider Colors */
+  --color-border-light: #E8E8E8;      /* Light borders */
+  --color-border-medium: #D0D0D0;     /* Medium borders, dividers */
+  --color-border-dark: #A0A0A0;       /* Dark borders */
+  --color-border-primary: rgba(0, 154, 68, 0.2);  /* Primary color borders */
+  
+  /* Status Colors - Semantic Meaning */
+  --color-status-active: #009A44;     /* Active status - Primary green */
+  --color-status-paid: #6B6B6B;       /* Paid status - Neutral gray */
+  --color-status-overdue: #D64545;    /* Overdue status - Red */
+  --color-status-auction: #D29D2B;    /* Auction status - Amber/Orange */
+  --color-status-pending: #F59E0B;    /* Pending status - Warning yellow */
+  
+  /* Functional Colors */
+  --color-success: #009A44;           /* Success - Primary green */
+  --color-error: #D64545;             /* Error - Red */
+  --color-warning: #F59E0B;           /* Warning - Orange */
+  --color-info: #3B82F6;              /* Info - Blue */
+  
+  /* Chart & Data Visualization Colors */
+  --color-chart-up: #009A44;          /* Price increase - Green */
+  --color-chart-down: #D64545;        /* Price decrease - Red */
+  --color-chart-line: #007A35;        /* Chart line - Dark green */
+  --color-chart-grid: #E8E8E8;        /* Chart grid lines */
+  
+  /* Shadow & Overlay Colors */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+  --shadow-primary: 0 4px 12px rgba(0, 154, 68, 0.2);
+  --overlay-dark: rgba(0, 0, 0, 0.5);
+  --overlay-light: rgba(255, 255, 255, 0.9);
+  
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.25rem;     /* 20px */
+  --text-2xl: 1.5rem;     /* 24px */
+  --text-3xl: 1.875rem;   /* 30px */
+  --text-4xl: 2.25rem;    /* 36px */
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;  /* 4px */
+  --spacing-sm: 0.5rem;   /* 8px */
+  --spacing-md: 1rem;     /* 16px */
+  --spacing-lg: 1.5rem;   /* 24px */
+  --spacing-xl: 2rem;     /* 32px */
+  --spacing-2xl: 3rem;    /* 48px */
+  --spacing-3xl: 4rem;    /* 64px */
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-2xl: 1.5rem;   /* 24px */
+  --radius-full: 9999px;  /* Full circle */
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+  
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

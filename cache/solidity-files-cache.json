@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "E:\\ANTIGRAV\\gold-pawn-system\\contracts\\GoldPawnContract.sol": {
+      "lastModificationDate": 1768054357046,
+      "contentHash": "b94944ba1a2c6b468e105b1758a1e259",
+      "sourceName": "contracts/GoldPawnContract.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "GoldPawnContract"
+      ]
+    }
+  }
+}
