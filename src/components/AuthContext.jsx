@@ -2,7 +2,11 @@
 import React, { createContext, useContext, useState } from 'react';
 
 const defaultAccounts = {
-  customer: { username: 'nasabah', password: '123456', role: 'customer', name: 'Budi Nasabah' },
+  customer1: { username: 'nasabah1', password: '123456', role: 'customer', name: 'Ahmad Santoso' },
+  customer2: { username: 'nasabah2', password: '123456', role: 'customer', name: 'Siti Nurhaliza' },
+  customer3: { username: 'nasabah3', password: '123456', role: 'customer', name: 'Budi Hartono' },
+  customer4: { username: 'nasabah4', password: '123456', role: 'customer', name: 'Rina Wati' },
+  customer5: { username: 'nasabah5', password: '123456', role: 'customer', name: 'Dedi Setiawan' },
   officer: { username: 'petugas', password: '123456', role: 'officer', name: 'Siti Petugas' },
   regulator: { username: 'regulator', password: '123456', role: 'regulator', name: 'Pak Regulator' },
 };
